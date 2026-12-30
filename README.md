@@ -1,62 +1,32 @@
 ## 👋 Olá, me chamo Raphael Procópio!
 
-Desenvolvedor Back-End, com foco em C# e .NET, atuando no desenvolvimento de aplicações e no aprimoramento de soluções de software.
+Desenvolvedor Full Stack com foco em **Back-End, C# e .NET**, estagiário na Vertown e estudante de Análise e Desenvolvimento de Sistemas na PUC Minas.
 
-Atualmente, cursando Análise e Desenvolvimento de Sistemas pela PUC Minas, venho desenvolvendo e aprimorando conhecimentos em C#, .NET, SQL Server e MySQL, além de JavaScript, HTML e CSS, ampliando minha compreensão sobre o desenvolvimento de aplicações web.
+Trabalho na modernização de um sistema legado, migrando relatórios e documentos para .NET 10, criando APIs REST, integrando com Angular e escrevendo testes com xUnit e Moq.
 
-Tenho interesse em desenvolvimento de software e soluções Back-End, buscando aplicar boas práticas de programação, organização e manutenção de código, além de evoluir continuamente meus conhecimentos técnicos.
+Também atuo no Suporte N2, o que me ajuda a entender os problemas de quem usa o sistema. Hoje busco me aprofundar em arquitetura e boas práticas no ecossistema .NET.
+
+---
+### 🚀 Projeto em destaque
+
+[**ResolveJá**](https://github.com/raphaelvimieiro/ResolveJa): plataforma que conecta clientes a profissionais de serviços residenciais. Idealizei o projeto, fui Scrum Master e desenvolvi parte do front-end.
 
 ---
 ### 🤖 Linguagens e Tecnologias
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-  <img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
- 
- <img 
- align="left" 
-    alt="C#" 
-    title="C#"
-    width="30px" 
-    style="padding-right: 10px;" 
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />     
-
- <img 
-    align="left" 
-    alt="SQL Microsft Server" 
-    title="SQL Microsft Server"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" />
-
-<br>
-
+<p>
+  <img alt="C#" title="C#" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />&nbsp;
+  <img alt=".NET" title=".NET" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" />&nbsp;
+  <img alt="Microsoft SQL Server" title="Microsoft SQL Server" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />&nbsp;
+  <img alt="MySQL" title="MySQL" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />&nbsp;
+  <img alt="Angular" title="Angular" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />&nbsp;
+  <img alt="JavaScript" title="JavaScript" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;
+  <img alt="HTML" title="HTML" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;
+  <img alt="CSS" title="CSS" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+</p>
 
 ---
-### 👤Social
-
-[![Social](    https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-proc%C3%B3pio-36a074380/)
-
+### 👤 Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-vimieiro/)
 
 
